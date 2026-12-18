@@ -1,4 +1,5 @@
-- Fixed a crash when opening the game on Android 10.
-- Wi-Fi Battle: phones now check they run the same version, damaged messages are ignored safely, and a lobby place frees up when a player leaves.
-- Music stops completely while the game is in the background, saving battery.
-- Themed app icon on Android 13 and later.
+- Fixed a crash when a Blob was caught in an explosion.
+- Every stage now leaves room to escape your first bomb, and the exit is never hidden where only a bounce pad, belt or whirlpool leads to it.
+- Award pop-ups now appear at the bottom of the screen, so they no longer cover the "Time's up!" banner (which now shows its "…" properly).
+- When time runs out, the chasers now appear further from you and take a moment to arrive.
+- The Battle screen's Wi-Fi buttons, and the stage clear, match and game over cards, now fit every screen and text size.
